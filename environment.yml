@@ -1,0 +1,24 @@
+name: spore-musam-system
+channels:
+  - conda-forge
+  - pytorch
+  - nvidia
+  - defaults
+dependencies:
+  - python=3.10
+  - flask
+  - numpy
+  - scipy
+  - scikit-image
+  - opencv
+  - imageio
+  - tifffile
+  - pillow
+  - pytorch
+  - torchvision
+  - micro_sam
+  - pip
+  - pip:
+      - groq
+      - transformers
+      - accelerate

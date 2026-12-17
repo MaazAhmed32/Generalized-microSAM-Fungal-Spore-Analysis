@@ -1,0 +1,13 @@
+{
+  "scope": "Generalized fungal spore analysis",
+  "notes": [
+    "This system is designed to detect and measure spore-like objects in microscopy images.",
+    "When species labels are unavailable, outputs should be interpreted as morphology-based groups rather than confirmed species identities.",
+    "Expert validation is recommended before using results for taxonomic conclusions."
+  ],
+  "morphotypes": {
+    "Elongated spore-like object": "Objects with high aspect ratio, typically measured using major/minor axis geometry.",
+    "Round spore-like object": "Objects with lower aspect ratio and relatively high circularity.",
+    "Oval/irregular spore-like object": "Objects that do not strongly match elongated or round groups."
+  }
+}

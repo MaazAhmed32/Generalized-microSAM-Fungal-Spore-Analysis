@@ -1,0 +1,4 @@
+# Optional only for CLIP-based crop label suggestions.
+torch>=2.0.0
+transformers>=4.38.0
+accelerate>=0.27.0
